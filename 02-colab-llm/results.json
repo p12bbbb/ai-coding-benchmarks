@@ -1,0 +1,520 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-06T19:27:21Z",
+    "backend": "vllm",
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_total_mib": 23034,
+    "gpu_vram_total_gib": 22.49,
+    "driver_version": "580.82.07",
+    "cuda_version": "13.0",
+    "cpu_count": 12,
+    "ram_total_gib": 53.0,
+    "python_version": "3.13.16",
+    "torch_version": "2.14.0+cu130",
+    "vllm_version": "0.34.0",
+    "transformers_version": "5.22.2"
+  },
+  "config": {
+    "target_input_tokens": 500,
+    "output_tokens": 256,
+    "single_repeats": 3,
+    "concurrent_batch_size": 8,
+    "concurrent_repeats": 3,
+    "gpu_memory_utilization": 0.9,
+    "max_model_len": 2048,
+    "enable_prefix_caching": false,
+    "ignore_eos": true,
+    "temperature": 0.0
+  },
+  "results": [
+    {
+      "id": "Qwen/Qwen3-8B",
+      "label": "Qwen3-8B (BF16)",
+      "family": "Qwen3",
+      "params_b": 8.19,
+      "precision": "BF16",
+      "dtype": "bfloat16",
+      "is_mm": false,
+      "release": "2025-04",
+      "arch_note": "标准稠密 GQA Transformer",
+      "status": "ok",
+      "backend": "vllm",
+      "download_time_s": 49.68,
+      "load_time_s": 97.92,
+      "vram_before_mib": 0,
+      "vram_total_allocated_mib": 19910,
+      "vram_total_allocated_gib": 19.44,
+      "actual_input_tokens": 500,
+      "actual_output_tokens": 256,
+      "single_runs": [
+        {
+          "run": 1,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 15.478,
+          "tok_per_s": 16.54
+        },
+        {
+          "run": 2,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 15.502,
+          "tok_per_s": 16.51
+        },
+        {
+          "run": 3,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 15.5156,
+          "tok_per_s": 16.5
+        }
+      ],
+      "single_median_tok_per_s": 16.51,
+      "single_median_latency_s": 15.502,
+      "concurrent8_runs": [
+        {
+          "run": 1,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 18.0111,
+          "output_tok_per_s": 113.71,
+          "total_tok_per_s": 335.79
+        },
+        {
+          "run": 2,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 18.0227,
+          "output_tok_per_s": 113.63,
+          "total_tok_per_s": 335.58
+        },
+        {
+          "run": 3,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 18.0703,
+          "output_tok_per_s": 113.34,
+          "total_tok_per_s": 334.69
+        }
+      ],
+      "concurrent8_median_out_tok_per_s": 113.63,
+      "concurrent8_median_total_tok_per_s": 335.58,
+      "concurrent8_median_latency_s": 18.023,
+      "model_weights_vram_gib": 15.27,
+      "weights_load_only_s": 8.48,
+      "kv_cache_vram_gib": 3.11,
+      "kv_cache_max_tokens": 18432
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "label": "DeepSeek-R1-Llama-8B (BF16)",
+      "family": "DeepSeek / Llama",
+      "params_b": 8.03,
+      "precision": "BF16",
+      "dtype": "bfloat16",
+      "is_mm": false,
+      "release": "2025-01",
+      "arch_note": "Llama-3.1 8B 架构推理蒸馏",
+      "status": "ok",
+      "backend": "vllm",
+      "download_time_s": 48.76,
+      "load_time_s": 81.78,
+      "vram_before_mib": 0,
+      "vram_total_allocated_mib": 20054,
+      "vram_total_allocated_gib": 19.58,
+      "actual_input_tokens": 500,
+      "actual_output_tokens": 256,
+      "single_runs": [
+        {
+          "run": 1,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 15.3163,
+          "tok_per_s": 16.71
+        },
+        {
+          "run": 2,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 15.3395,
+          "tok_per_s": 16.69
+        },
+        {
+          "run": 3,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 15.3485,
+          "tok_per_s": 16.68
+        }
+      ],
+      "single_median_tok_per_s": 16.69,
+      "single_median_latency_s": 15.339,
+      "concurrent8_runs": [
+        {
+          "run": 1,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 17.5396,
+          "output_tok_per_s": 116.76,
+          "total_tok_per_s": 344.82
+        },
+        {
+          "run": 2,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 17.5297,
+          "output_tok_per_s": 116.83,
+          "total_tok_per_s": 345.01
+        },
+        {
+          "run": 3,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 17.4983,
+          "output_tok_per_s": 117.04,
+          "total_tok_per_s": 345.63
+        }
+      ],
+      "concurrent8_median_out_tok_per_s": 116.83,
+      "concurrent8_median_total_tok_per_s": 345.01,
+      "concurrent8_median_latency_s": 17.53,
+      "model_weights_vram_gib": 15.0,
+      "weights_load_only_s": 8.34,
+      "kv_cache_vram_gib": 3.57,
+      "kv_cache_max_tokens": 24064
+    },
+    {
+      "id": "Qwen/Qwen3-8B-AWQ",
+      "label": "Qwen3-8B (AWQ 4-bit)",
+      "family": "Qwen3",
+      "params_b": 8.19,
+      "precision": "AWQ 4-bit",
+      "dtype": "auto",
+      "is_mm": false,
+      "release": "2025-05",
+      "arch_note": "4-bit AWQ 量化对比",
+      "status": "ok",
+      "backend": "vllm",
+      "download_time_s": 19.91,
+      "load_time_s": 89.95,
+      "vram_before_mib": 0,
+      "vram_total_allocated_mib": 19872,
+      "vram_total_allocated_gib": 19.41,
+      "actual_input_tokens": 500,
+      "actual_output_tokens": 256,
+      "single_runs": [
+        {
+          "run": 1,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 5.5646,
+          "tok_per_s": 46.0
+        },
+        {
+          "run": 2,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 5.583,
+          "tok_per_s": 45.85
+        },
+        {
+          "run": 3,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 5.5855,
+          "tok_per_s": 45.83
+        }
+      ],
+      "single_median_tok_per_s": 45.85,
+      "single_median_latency_s": 5.583,
+      "concurrent8_runs": [
+        {
+          "run": 1,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 7.4089,
+          "output_tok_per_s": 276.42,
+          "total_tok_per_s": 816.32
+        },
+        {
+          "run": 2,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 7.4089,
+          "output_tok_per_s": 276.42,
+          "total_tok_per_s": 816.31
+        },
+        {
+          "run": 3,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 7.408,
+          "output_tok_per_s": 276.46,
+          "total_tok_per_s": 816.42
+        }
+      ],
+      "concurrent8_median_out_tok_per_s": 276.42,
+      "concurrent8_median_total_tok_per_s": 816.32,
+      "concurrent8_median_latency_s": 7.409,
+      "model_weights_vram_gib": 5.71,
+      "weights_load_only_s": 11.56,
+      "kv_cache_vram_gib": 12.65,
+      "kv_cache_max_tokens": 87040
+    },
+    {
+      "id": "Qwen/Qwen3-14B-AWQ",
+      "label": "Qwen3-14B (AWQ 4-bit)",
+      "family": "Qwen3",
+      "params_b": 14.77,
+      "precision": "AWQ 4-bit",
+      "dtype": "auto",
+      "is_mm": false,
+      "release": "2025-05",
+      "arch_note": "14B 4-bit AWQ 量化部署",
+      "status": "ok",
+      "backend": "vllm",
+      "download_time_s": 33.79,
+      "load_time_s": 102.12,
+      "vram_before_mib": 0,
+      "vram_total_allocated_mib": 19758,
+      "vram_total_allocated_gib": 19.29,
+      "actual_input_tokens": 500,
+      "actual_output_tokens": 256,
+      "single_runs": [
+        {
+          "run": 1,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 9.1951,
+          "tok_per_s": 27.84
+        },
+        {
+          "run": 2,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 9.2255,
+          "tok_per_s": 27.75
+        },
+        {
+          "run": 3,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 9.2386,
+          "tok_per_s": 27.71
+        }
+      ],
+      "single_median_tok_per_s": 27.75,
+      "single_median_latency_s": 9.226,
+      "concurrent8_runs": [
+        {
+          "run": 1,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 12.4004,
+          "output_tok_per_s": 165.16,
+          "total_tok_per_s": 487.73
+        },
+        {
+          "run": 2,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 12.3211,
+          "output_tok_per_s": 166.22,
+          "total_tok_per_s": 490.86
+        },
+        {
+          "run": 3,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 12.2829,
+          "output_tok_per_s": 166.74,
+          "total_tok_per_s": 492.39
+        }
+      ],
+      "concurrent8_median_out_tok_per_s": 166.22,
+      "concurrent8_median_total_tok_per_s": 490.86,
+      "concurrent8_median_latency_s": 12.321,
+      "model_weights_vram_gib": 9.44,
+      "weights_load_only_s": 10.98,
+      "kv_cache_vram_gib": 8.6,
+      "kv_cache_max_tokens": 51712
+    },
+    {
+      "id": "google/gemma-4-E4B-it",
+      "label": "Gemma-4-E4B-it (BF16)",
+      "family": "Gemma 4",
+      "params_b": 8.0,
+      "precision": "BF16",
+      "dtype": "bfloat16",
+      "is_mm": true,
+      "release": "2026-03",
+      "arch_note": "8.0B总参 / 4.5B有效参数 (PLE)",
+      "status": "ok",
+      "backend": "vllm",
+      "download_time_s": 0.76,
+      "load_time_s": 102.93,
+      "vram_before_mib": 0,
+      "vram_total_allocated_mib": 19844,
+      "vram_total_allocated_gib": 19.38,
+      "actual_input_tokens": 500,
+      "actual_output_tokens": 256,
+      "single_runs": [
+        {
+          "run": 1,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 9.9353,
+          "tok_per_s": 25.77
+        },
+        {
+          "run": 2,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 9.9493,
+          "tok_per_s": 25.73
+        },
+        {
+          "run": 3,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 9.9572,
+          "tok_per_s": 25.71
+        }
+      ],
+      "single_median_tok_per_s": 25.73,
+      "single_median_latency_s": 9.949,
+      "concurrent8_runs": [
+        {
+          "run": 1,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 11.2592,
+          "output_tok_per_s": 181.89,
+          "total_tok_per_s": 537.16
+        },
+        {
+          "run": 2,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 11.2606,
+          "output_tok_per_s": 181.87,
+          "total_tok_per_s": 537.09
+        },
+        {
+          "run": 3,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 11.2624,
+          "output_tok_per_s": 181.84,
+          "total_tok_per_s": 537.01
+        }
+      ],
+      "concurrent8_median_out_tok_per_s": 181.87,
+      "concurrent8_median_total_tok_per_s": 537.09,
+      "concurrent8_median_latency_s": 11.261,
+      "model_weights_vram_gib": 14.29,
+      "weights_load_only_s": 45.05,
+      "kv_cache_vram_gib": 4.34,
+      "kv_cache_max_tokens": 55313
+    },
+    {
+      "id": "Qwen/Qwen3.5-9B",
+      "label": "Qwen3.5-9B (BF16)",
+      "family": "Qwen3.5",
+      "params_b": 9.65,
+      "precision": "BF16",
+      "dtype": "bfloat16",
+      "is_mm": true,
+      "release": "2026-02",
+      "arch_note": "混合线性注意力 (Gated DeltaNet + GQA)",
+      "extra_llm_kwargs": {
+        "max_num_seqs": 64
+      },
+      "status": "ok",
+      "backend": "vllm",
+      "download_time_s": 0.99,
+      "load_time_s": 107.0,
+      "vram_before_mib": 0,
+      "vram_total_allocated_mib": 19986,
+      "vram_total_allocated_gib": 19.52,
+      "actual_input_tokens": 500,
+      "actual_output_tokens": 256,
+      "single_runs": [
+        {
+          "run": 1,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 16.1414,
+          "tok_per_s": 15.86
+        },
+        {
+          "run": 2,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 16.1621,
+          "tok_per_s": 15.84
+        },
+        {
+          "run": 3,
+          "input_tokens": 500,
+          "output_tokens": 256,
+          "elapsed_s": 16.1726,
+          "tok_per_s": 15.83
+        }
+      ],
+      "single_median_tok_per_s": 15.84,
+      "single_median_latency_s": 16.162,
+      "concurrent8_runs": [
+        {
+          "run": 1,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 19.0262,
+          "output_tok_per_s": 107.64,
+          "total_tok_per_s": 317.88
+        },
+        {
+          "run": 2,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 19.0313,
+          "output_tok_per_s": 107.61,
+          "total_tok_per_s": 317.79
+        },
+        {
+          "run": 3,
+          "batch_size": 8,
+          "total_input_tokens": 4000,
+          "total_output_tokens": 2048,
+          "elapsed_s": 19.023,
+          "output_tok_per_s": 107.66,
+          "total_tok_per_s": 317.93
+        }
+      ],
+      "concurrent8_median_out_tok_per_s": 107.64,
+      "concurrent8_median_total_tok_per_s": 317.88,
+      "concurrent8_median_latency_s": 19.026,
+      "model_weights_vram_gib": 16.71,
+      "weights_load_only_s": 52.87,
+      "kv_cache_vram_gib": 2.23,
+      "kv_cache_max_tokens": 21065
+    }
+  ]
+}
